@@ -1,372 +1,201 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PT ZHEDVANOIS CREATIVE AGENCY — Konten Media, Jurnalistik Digital, Multimedia & ERP</title>
-<meta name="description" content="Agensi digital untuk inovasi konten media, jurnalistik digital, kurasi konten multimedia, distribusi visual, custom ERP, dan sistem manajemen operasional bisnis.">
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZHEDVANOIS.ID — Creative Agency & ERP</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<style type="text/tailwindcss">
-body{font-family:Inter,sans-serif}
-h1,h2,h3,.hd{font-family:'Plus Jakarta Sans',sans-serif}
-@layer components{
-.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold bg-[#2563EB] text-white hover:bg-blue-700 transition}
-.btn2{@apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold border border-slate-300 text-slate-700 bg-white hover:bg-slate-100 transition}
-.btn-s{@apply px-2.5 py-1 text-xs}
-.card{@apply bg-white rounded-xl border border-slate-200 p-5}
-.inp{@apply w-full border border-slate-300 rounded-lg px-3 py-2 text-sm mb-3}
-.bd{@apply inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold}
-.nav{@apply flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm text-slate-600 hover:bg-blue-50}
-th{@apply text-left text-xs font-semibold text-slate-500 px-3 py-2 bg-slate-50}
-td{@apply px-3 py-2 text-sm border-t border-slate-100}
-}
-</style>
 <style>
-@media print{body>*:not(#modal){display:none!important}#modal{position:static!important;background:none!important}.noprint{display:none!important}}
-</style>
-</head>
-<body class="bg-white text-slate-800">
+body{font-family:Inter,sans-serif;background:#fff;color:#0f172a}
+h1,h2,h3,.hd{font-family:'Plus Jakarta Sans',sans-serif}
+.fade{-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 55%,transparent 100%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
+.btn{background:#2563EB;color:#fff;border-radius:.6rem;padding:.55rem 1rem;font-weight:600;font-size:.85rem}.btn:hover{background:#1d4ed8}
+.btn2{border:1px solid #cbd5e1;border-radius:.6rem;padding:.55rem 1rem;font-weight:600;font-size:.85rem;background:#fff}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:1rem;padding:1.1rem}
+th{text-align:left;font-size:.7rem;text-transform:uppercase;color:#64748b;padding:.5rem}td{padding:.5rem;border-top:1px solid #f1f5f9;font-size:.85rem}
+.bd{padding:.1rem .5rem;border-radius:9px;font-size:.7rem;font-weight:600}.g{background:#dcfce7;color:#166534}.y{background:#fef9c3;color:#854d0e}.r{background:#fee2e2;color:#991b1b}.b{background:#dbeafe;color:#1e40af}
+input,select{border:1px solid #cbd5e1;border-radius:.5rem;padding:.45rem .6rem;font-size:.85rem;width:100%}
+.nav.on{background:#2563EB;color:#fff}
+</style></head><body>
 
-<!-- ============ LANDING ============ -->
+<!-- LANDING -->
 <div id="land">
-<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 text-slate-900">
- <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-  <a href="#beranda" class="flex items-center gap-2.5"><img src="logo.png" alt="Logo ZHEDVANOIS.ID" class="h-9 w-auto" onerror="this.style.display='none'"><span class="hd font-extrabold text-lg tracking-tight">ZHEDVANOIS.ID</span></a>
-  <nav class="hidden lg:flex items-center gap-5 text-sm text-slate-600">
-   <a href="#beranda" class="hover:text-[#2563EB]">Beranda</a><a href="#tentang" class="hover:text-[#2563EB]">Tentang Kami</a><a href="#layanan" class="hover:text-[#2563EB]">Layanan</a><a href="#solusi" class="hover:text-[#2563EB]">Solusi Bisnis</a><a href="#fitur" class="hover:text-[#2563EB]">Fitur Sistem</a><a href="#sektor" class="hover:text-[#2563EB]">Sektor Industri</a></nav>
-  <button class="btn" onclick="openSel()"><i data-lucide="play-circle" class="w-4 h-4"></i>Akses Live Demo</button>
- </div>
-</header>
+<header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-100">
+ <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="#" class="flex items-center gap-2"><img src="logo.png" alt="Logo" class="h-9 w-9 object-contain" onerror="this.style.display='none'"><span class="hd font-extrabold text-lg text-blue-600 tracking-tight">ZHEDVANOIS.ID</span></a>
+  <nav class="hidden md:flex gap-6 text-sm font-medium text-slate-600"><a href="#beranda" class="hover:text-blue-600">Beranda</a><a href="#solusi" class="hover:text-blue-600">Solusi Bisnis</a><a href="#fitur" class="hover:text-blue-600">Fitur Sistem</a><a href="#sektor" class="hover:text-blue-600">Sektor Industri</a></nav>
+  <button class="btn" onclick="openSel()">Akses Live Demo</button>
+ </div></header>
 
-<section id="beranda" class="bg-gradient-to-b from-white to-blue-50 text-slate-900">
- <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
-  <div>
-   <div class="inline-block rounded-full bg-blue-100 text-[#2563EB] text-xs font-semibold px-3 py-1 mb-4">Konten Media · Jurnalistik Digital · Multimedia · ERP</div>
-   <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Kendalikan Seluruh Operasional Bisnis Anda dalam Satu Dasbor Real-Time.</h1>
-   <p class="mt-5 text-slate-600 max-w-xl">PT ZHEDVANOIS CREATIVE AGENCY membantu pemilik bisnis memangkas kebocoran stok, mengotomatiskan laporan keuangan, dan memantau kinerja karyawan tanpa kerumitan teknis.</p>
-   <div class="mt-8 flex flex-wrap gap-3">
-    <button class="btn !px-5 !py-3" onclick="openSel()"><i data-lucide="mouse-pointer-click" class="w-4 h-4"></i>Coba Demo Interaktif</button>
-    <a class="btn2 !px-5 !py-3" target="_blank" rel="noopener" href="https://wa.me/628111190396?text=Halo%20PT%20Zhedvanois%20Creative%20Agency,%20saya%20tertarik%20konsultasi%20sistem%20ERP"><i data-lucide="message-circle" class="w-4 h-4"></i>Konsultasi via WhatsApp</a>
-   </div>
-  </div>
-  <div class="rounded-2xl bg-white border border-blue-100 shadow-lg p-5">
-   <div class="flex items-center justify-between text-xs text-slate-500 mb-3"><span>Dasbor Eksekutif — hari ini</span><span class="text-emerald-600">● live</span></div>
-   <div class="grid grid-cols-2 gap-3">
-    <div class="rounded-lg bg-blue-50 p-3"><div class="text-xs text-slate-500">Omzet</div><div class="hd text-xl font-bold">Rp5.470.000</div></div>
-    <div class="rounded-lg bg-blue-50 p-3"><div class="text-xs text-slate-500">Laba estimasi</div><div class="hd text-xl font-bold text-emerald-600">Rp3.920.000</div></div>
-    <div class="rounded-lg bg-blue-50 p-3"><div class="text-xs text-slate-500">Kehadiran</div><div class="hd text-xl font-bold">80%</div></div>
-    <div class="rounded-lg bg-blue-50 p-3"><div class="text-xs text-slate-500">Stok menipis</div><div class="hd text-xl font-bold text-amber-600">2 item</div></div>
-   </div>
-  </div>
+<section id="beranda" class="max-w-6xl mx-auto px-4 pt-14 grid md:grid-cols-2 gap-8 items-center">
+ <div>
+  <span class="bd b">Creative Agency & ERP</span>
+  <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-4">Kendalikan Seluruh Operasional Bisnis Anda dalam <span class="text-blue-600">Satu Dasbor Real-Time.</span></h1>
+  <p class="text-slate-600 mt-4">PT ZHEDVANOIS CREATIVE AGENCY membangun website, branding digital, dan sistem ERP custom — dari kasir, stok, absensi, hingga penggajian — yang disesuaikan dengan cara kerja bisnis Anda.</p>
+  <div class="flex flex-wrap gap-3 mt-6"><button class="btn" onclick="openSel()">Coba Demo Interaktif</button><a class="btn2" target="_blank" href="https://wa.me/6285190802348?text=Halo%20PT%20Zhedvanois%20Creative%20Agency,%20saya%20tertarik%20konsultasi%20sistem%20ERP">Konsultasi via WhatsApp</a></div>
  </div>
+ <img src="gambar1.png" alt="Tim berdiskusi" class="fade w-full" onerror="this.style.display='none'">
 </section>
 
-<section id="tentang" class="bg-white">
- <div class="max-w-6xl mx-auto px-4 py-16 md:py-20 grid md:grid-cols-2 gap-10 items-center">
-  <div>
-   <div class="text-xs font-semibold tracking-wider text-[#2563EB] uppercase mb-2">Tentang Kami</div>
-   <h2 class="text-2xl md:text-4xl font-extrabold leading-tight">Agensi digital yang merangkai cerita dan sistem bisnis Anda.</h2>
-   <p class="mt-4 text-slate-600">PT ZHEDVANOIS CREATIVE AGENCY adalah agensi digital yang berfokus pada inovasi konten media, jurnalistik digital, kurasi konten multimedia, dan distribusi visual. Kami membantu merek, organisasi, dan pelaku usaha tampil kredibel, konsisten, dan sampai ke audiens yang tepat.</p>
-   <p class="mt-3 text-slate-600">Di sisi lain, kami membangun custom ERP dan sistem manajemen operasional bisnis, sehingga pemilik usaha bisa memantau stok, keuangan, dan kinerja tim dalam satu dasbor. Konten yang kuat dan operasional yang rapi, keduanya kami tangani dari satu tim.</p>
-   <div class="grid grid-cols-3 gap-3 mt-6 text-center">
-    <div class="rounded-xl bg-blue-50 p-3"><div class="hd text-2xl font-extrabold text-[#2563EB]">6</div><div class="text-xs text-slate-500">Lini layanan</div></div>
-    <div class="rounded-xl bg-blue-50 p-3"><div class="hd text-2xl font-extrabold text-[#2563EB]">5</div><div class="text-xs text-slate-500">Sektor industri ERP</div></div>
-    <div class="rounded-xl bg-blue-50 p-3"><div class="hd text-sm font-extrabold text-[#2563EB] leading-8">Malang</div><div class="text-xs text-slate-500">&amp; layanan nasional</div></div>
-   </div>
-  </div>
-  <div class="grid grid-cols-2 gap-4">
-   <div class="card"><i data-lucide="sparkles" class="text-[#2563EB] mb-2"></i><b class="text-sm">Kreatif</b><p class="text-xs text-slate-500 mt-1">Ide konten segar yang sesuai karakter merek Anda.</p></div>
-   <div class="card"><i data-lucide="shield-check" class="text-[#2563EB] mb-2"></i><b class="text-sm">Kredibel</b><p class="text-xs text-slate-500 mt-1">Penyajian informasi yang akurat, rapi, dan dapat dipercaya.</p></div>
-   <div class="card"><i data-lucide="bar-chart-3" class="text-[#2563EB] mb-2"></i><b class="text-sm">Terukur</b><p class="text-xs text-slate-500 mt-1">Hasil dipantau lewat data, baik konten maupun operasional.</p></div>
-   <div class="card"><i data-lucide="handshake" class="text-[#2563EB] mb-2"></i><b class="text-sm">Kolaboratif</b><p class="text-xs text-slate-500 mt-1">Bekerja berdampingan dengan tim Anda, bukan sekadar vendor.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="layanan" class="bg-blue-50/60 border-y border-blue-100">
- <div class="max-w-6xl mx-auto px-4 py-16">
-  <div class="text-xs font-semibold tracking-wider text-[#2563EB] uppercase mb-2">Layanan Kami</div>
-  <h2 class="text-2xl md:text-3xl font-extrabold">Dari konten hingga sistem operasional</h2>
-  <p class="text-slate-500 mt-2 max-w-2xl">Enam lini layanan yang bisa dipakai sendiri-sendiri maupun dipadukan sesuai kebutuhan bisnis Anda.</p>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">
-   <div class="card"><i data-lucide="clapperboard" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">Inovasi Konten Media</h3><p class="text-sm text-slate-500 mt-1">Perencanaan dan produksi konten kreatif: artikel, video, desain, hingga kampanye digital yang selaras dengan identitas merek.</p></div>
-   <div class="card"><i data-lucide="newspaper" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">Jurnalistik Digital</h3><p class="text-sm text-slate-500 mt-1">Peliputan, penulisan berita, dan penyajian informasi berbasis fakta untuk portal, komunitas, dan lembaga.</p></div>
-   <div class="card"><i data-lucide="images" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">Kurasi Konten Multimedia</h3><p class="text-sm text-slate-500 mt-1">Seleksi, penataan, dan pengemasan materi foto, video, audio, dan teks menjadi tayangan yang runtut dan menarik.</p></div>
-   <div class="card"><i data-lucide="share-2" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">Distribusi Visual</h3><p class="text-sm text-slate-500 mt-1">Penyebaran konten visual ke kanal yang tepat agar menjangkau audiens target secara konsisten.</p></div>
-   <div class="card flex flex-col"><i data-lucide="boxes" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">Custom ERP</h3><p class="text-sm text-slate-500 mt-1 flex-1">Sistem ERP yang disesuaikan dengan alur kerja bisnis Anda: stok, kasir, keuangan, HRIS, dan penggajian.</p><button class="btn btn-s mt-4 self-start" onclick="openSel()">Coba Demo ERP</button></div>
-   <div class="card flex flex-col"><i data-lucide="workflow" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">Sistem Manajemen Operasional Bisnis</h3><p class="text-sm text-slate-500 mt-1 flex-1">Digitalisasi proses harian, mulai dari absensi, tugas, persetujuan, hingga laporan, agar usaha berjalan tertib.</p><button class="btn2 btn-s mt-4 self-start" onclick="openSel()">Lihat Simulasi</button></div>
-  </div>
- </div>
-</section>
-
-<section id="solusi" class="max-w-6xl mx-auto px-4 py-16">
- <div class="text-xs font-semibold tracking-wider text-[#2563EB] uppercase mb-2">Solusi ERP</div>
- <h2 class="text-2xl md:text-3xl font-extrabold">Masalah yang kami selesaikan</h2>
- <p class="text-slate-500 mt-2">Dari kebiasaan lama yang bocor di mana-mana menjadi satu sistem yang terhubung.</p>
+<section id="solusi" class="max-w-6xl mx-auto px-4 py-14">
+ <h2 class="text-2xl md:text-3xl font-extrabold text-center">Masalah yang Kami Selesaikan</h2>
  <div class="grid md:grid-cols-2 gap-5 mt-8">
-  <div class="card border-red-200"><h3 class="font-bold text-red-600 mb-3">Cara lama</h3><ul class="space-y-2.5 text-sm">
-   <li class="flex gap-2"><i data-lucide="x-circle" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>Rekap Excel manual, rawan salah dan beda versi</li>
-   <li class="flex gap-2"><i data-lucide="x-circle" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>Stok fisik selisih dengan catatan, baru ketahuan saat habis</li>
-   <li class="flex gap-2"><i data-lucide="x-circle" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>Absensi titip dan data jam kerja tidak bisa diverifikasi</li>
-   <li class="flex gap-2"><i data-lucide="x-circle" class="w-4 h-4 text-red-500 shrink-0 mt-0.5"></i>Laporan keuangan telat berhari-hari setelah bulan berakhir</li></ul></div>
-  <div class="card border-emerald-200"><h3 class="font-bold text-emerald-600 mb-3">Dengan sistem Zhedvanois</h3><ul class="space-y-2.5 text-sm">
-   <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>Transaksi otomatis masuk ke laporan dan dasbor</li>
-   <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>Stok berkurang otomatis, peringatan dini saat menipis</li>
-   <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>Absen digital berlokasi, langsung terhubung ke payroll</li>
-   <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>Arus kas dan laba terlihat real-time kapan saja</li></ul></div>
+  <div class="card border-red-100"><h3 class="font-bold text-red-600 mb-3">Cara Lama</h3><ul class="space-y-2 text-sm text-slate-600"><li>✗ Rekap Excel manual, rawan salah</li><li>✗ Stok fisik selisih dengan catatan</li><li>✗ Absensi titip, tidak bisa dilacak</li><li>✗ Laporan telat, keputusan terlambat</li></ul></div>
+  <div class="card border-blue-200 bg-blue-50/40"><h3 class="font-bold text-blue-600 mb-3">Sistem Terintegrasi ZHEDVANOIS</h3><ul class="space-y-2 text-sm text-slate-700"><li>✓ Transaksi otomatis masuk laporan</li><li>✓ Stok berkurang real-time saat penjualan</li><li>✓ Absensi berbasis lokasi GPS</li><li>✓ Dasbor owner kapan saja, dari HP</li></ul></div>
+ </div>
+ <div class="grid md:grid-cols-2 gap-6 mt-10 items-center">
+  <img src="gambar2.png" alt="Presentasi pengusaha" class="fade w-full" onerror="this.style.display='none'">
+  <div><h3 class="text-xl font-extrabold">Tentang PT ZHEDVANOIS CREATIVE AGENCY</h3><p class="text-slate-600 mt-3 text-sm">Kami adalah mitra digital untuk pemilik bisnis: Creative Agency (branding, website, konten) dan pengembangan ERP custom untuk F&B, retail, properti, manufaktur, serta jasa. Tujuan kami sederhana — bisnis Anda berjalan rapi, transparan, dan bisa dipantau dari mana saja.</p></div>
  </div>
 </section>
 
-<section id="fitur" class="bg-white border-y border-slate-200">
- <div class="max-w-6xl mx-auto px-4 py-16">
-  <h2 class="text-2xl md:text-3xl font-extrabold">Fitur sistem</h2>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8 text-sm">
-   <div class="card"><i data-lucide="layout-dashboard" class="text-[#2563EB] mb-2"></i><b>Dasbor eksekutif</b><p class="text-slate-500 mt-1">KPI, grafik tren, dan smart alerts.</p></div>
-   <div class="card"><i data-lucide="package" class="text-[#2563EB] mb-2"></i><b>Smart inventory</b><p class="text-slate-500 mt-1">SKU, stok, restock, status otomatis.</p></div>
-   <div class="card"><i data-lucide="users" class="text-[#2563EB] mb-2"></i><b>HRIS &amp; payroll</b><p class="text-slate-500 mt-1">Absensi, slip gaji, cuti, dan lembur.</p></div>
-   <div class="card"><i data-lucide="wallet" class="text-[#2563EB] mb-2"></i><b>Keuangan</b><p class="text-slate-500 mt-1">Buku kas masuk dan keluar otomatis.</p></div>
-  </div>
- </div>
+<section id="fitur" class="bg-slate-50 py-14"><div class="max-w-6xl mx-auto px-4">
+ <h2 class="text-2xl md:text-3xl font-extrabold text-center">Fitur Sistem</h2>
+ <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mt-8" id="feats"></div>
+ <div class="mt-10"><img src="gambar3.png" alt="Kesepakatan bisnis" class="fade w-full max-w-3xl mx-auto" onerror="this.style.display='none'"></div>
+</div></section>
+
+<section id="sektor" class="max-w-6xl mx-auto px-4 py-14">
+ <h2 class="text-2xl md:text-3xl font-extrabold text-center">Sektor Industri</h2>
+ <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4 mt-8" id="sectcards"></div>
 </section>
 
-<section id="sektor" class="max-w-6xl mx-auto px-4 py-16">
- <h2 class="text-2xl md:text-3xl font-extrabold">Sektor industri</h2>
- <p class="text-slate-500 mt-2">Pilih sektor, lalu coba sistemnya langsung.</p>
- <div id="secCards" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"></div>
-</section>
-
-<footer class="bg-blue-50 text-slate-600">
- <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-sm">
-  <div><div class="hd font-bold text-slate-900">PT ZHEDVANOIS CREATIVE AGENCY</div><p class="mt-2 text-slate-500">Agensi digital untuk inovasi konten media, jurnalistik digital, kurasi konten multimedia, distribusi visual, custom ERP, dan sistem manajemen operasional bisnis.</p></div>
-  <div><div class="font-semibold text-slate-900 mb-2">Kontak</div>
-   <p>Email: <a class="underline" href="mailto:cs@zhedvanois.id">cs@zhedvanois.id</a></p>
-   <p>WhatsApp: <a class="underline" target="_blank" rel="noopener" href="https://wa.me/628111190396">0811-1190-396</a> / <a class="underline" target="_blank" rel="noopener" href="https://wa.me/6285190002348">0851-9000-2348</a></p></div>
-  <div><div class="font-semibold text-slate-900 mb-2">Area layanan</div><p>Malang &amp; Nasional</p></div>
- </div>
- <div class="border-t border-blue-100 text-center text-xs text-slate-500 py-4">© <span id="yr"></span> PT ZHEDVANOIS CREATIVE AGENCY. Hak cipta dilindungi.</div>
-</footer>
+<footer class="bg-slate-900 text-slate-300 py-10"><div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-6 text-sm">
+ <div><div class="flex items-center gap-2"><img src="logo.png" class="h-8 w-8 object-contain bg-white rounded" onerror="this.style.display='none'"><b class="hd text-white text-lg">ZHEDVANOIS.ID</b></div><p class="mt-3">PT ZHEDVANOIS CREATIVE AGENCY — Digital Agency, Custom ERP & Sistem Manajemen Operasional Bisnis.</p></div>
+ <div><p>WhatsApp: <a class="text-blue-400" href="https://wa.me/6285190802348">0851-9080-2348</a></p><p>Email: <a class="text-blue-400" href="mailto:cs@zhedvanois.id">cs@zhedvanois.id</a></p><p class="mt-4 text-slate-500">© 2026 PT ZHEDVANOIS CREATIVE AGENCY. Hak cipta dilindungi.</p></div>
+</div></footer>
 </div>
 
-<!-- ============ APP ============ -->
-<div id="app" class="hidden min-h-screen bg-slate-50">
- <div id="ov" class="fixed inset-0 bg-black/50 z-30 hidden lg:hidden" onclick="drawer(false)"></div>
- <aside id="side" class="fixed inset-y-0 left-0 w-64 bg-white border-r border-slate-200 z-40 p-4 flex flex-col -translate-x-full lg:translate-x-0 transition-transform">
-  <div class="flex items-center gap-2 mb-6 px-1"><img src="logo.png" alt="Logo" class="h-8 w-auto" onerror="this.style.display='none'"><div class="hd font-bold text-slate-900 text-sm leading-tight">ZHEDVANOIS.ID<br><span class="text-[11px] font-normal text-slate-500" id="secName"></span></div></div>
-  <nav id="navL" class="space-y-1 flex-1"></nav>
-  <div class="text-[11px] text-slate-500 mt-4">Data demo tersimpan di browser Anda.</div>
+<!-- SELECTOR -->
+<div id="sel" class="hidden fixed inset-0 z-50 bg-slate-900/60 overflow-auto p-4"><div class="bg-white rounded-2xl max-w-3xl mx-auto p-6 mt-8">
+ <div class="flex justify-between"><h2 class="text-xl font-extrabold">Pilih Sektor Bisnis</h2><button onclick="closeSel()" class="text-slate-400 text-xl">✕</button></div>
+ <div class="grid gap-3 mt-4" id="selList"></div></div></div>
+
+<!-- APP -->
+<div id="app" class="hidden fixed inset-0 z-40 bg-slate-50 flex">
+ <aside id="side" class="fixed md:static inset-y-0 left-0 w-60 bg-slate-900 text-slate-300 p-4 -translate-x-full md:translate-x-0 transition z-50 flex flex-col">
+  <div class="flex items-center gap-2 text-white mb-5"><img src="logo.png" class="h-7 w-7 object-contain bg-white rounded" onerror="this.style.display='none'"><b class="hd">ZHEDVANOIS.ID</b></div>
+  <nav id="menu" class="space-y-1 text-sm flex-1"></nav>
+  <button class="btn2 w-full mt-2 text-slate-800" onclick="goHome()">← Kembali ke Beranda</button>
  </aside>
- <div class="lg:ml-64">
-  <div class="sticky top-0 z-20 bg-white border-b border-slate-200 px-4 py-3 flex flex-wrap items-center gap-2">
-   <button class="btn2 btn-s lg:hidden" onclick="drawer(true)"><i data-lucide="menu" class="w-4 h-4"></i></button>
-   <div class="inline-flex rounded-lg bg-slate-100 p-1 text-sm font-semibold" id="roleSw"></div>
-   <div class="ml-auto flex flex-wrap gap-2">
-    <button class="btn2 btn-s" onclick="openSel()"><i data-lucide="repeat" class="w-3.5 h-3.5"></i>Ganti Sektor</button>
-    <button class="btn2 btn-s" onclick="resetDemo()"><i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>Reset Data Demo</button>
-    <button class="btn2 btn-s" onclick="goHome()"><i data-lucide="home" class="w-3.5 h-3.5"></i>Kembali ke Beranda</button>
-   </div>
-  </div>
-  <main id="main" class="p-4 md:p-6 max-w-6xl"></main>
+ <div class="flex-1 flex flex-col min-w-0">
+  <div class="bg-white border-b px-3 py-2 flex flex-wrap items-center gap-2">
+   <button class="md:hidden btn2" onclick="side.classList.toggle('-translate-x-full')">☰</button>
+   <b id="secName" class="hd text-sm"></b>
+   <div class="ml-auto flex flex-wrap gap-2 items-center">
+    <div class="flex rounded-lg border overflow-hidden text-xs font-semibold"><button id="rOwner" onclick="setRole('owner')" class="px-3 py-2">Owner/Admin</button><button id="rStaff" onclick="setRole('staff')" class="px-3 py-2">Karyawan</button></div>
+    <button class="btn2" onclick="openSel()">Ganti Sektor</button><button class="btn2" onclick="resetDemo()">Reset Data Demo</button>
+   </div></div>
+  <main id="main" class="flex-1 overflow-auto p-4"></main>
  </div>
 </div>
 
-<div id="modal" class="hidden fixed inset-0 bg-slate-900/60 z-50 items-center justify-center p-4" onclick="if(event.target===this)closeM()"><div id="mbox" class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-auto p-6"></div></div>
-<div id="toast" class="fixed bottom-4 right-4 z-[60] bg-slate-900 text-white text-sm px-4 py-2 rounded-lg hidden"></div>
+<!-- MODAL -->
+<div id="modal" class="hidden fixed inset-0 z-[60] bg-slate-900/60 flex items-center justify-center p-4"><div class="bg-white rounded-2xl max-w-md w-full p-6 max-h-[90vh] overflow-auto"><div id="mbody"></div><div class="flex gap-2 mt-4"><button class="btn2" onclick="modal.classList.add('hidden')">Tutup</button><button id="mprint" class="btn hidden" onclick="window.print()">Cetak</button></div></div></div>
 
 <script>
-'use strict';
-/* ---------- Utilitas ---------- */
-const $=s=>document.querySelector(s);
-const rp=n=>(n<0?'-':'')+'Rp'+Math.abs(Math.round(n)).toLocaleString('id-ID');
-const td=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const tm=()=>new Date().toTimeString().slice(0,5);
-const ic=()=>window.lucide&&lucide.createIcons();
-const KEY='zhed_erp_demo_v1';
-let S={view:'land',role:'owner',page:'dash'},D=null,cart={},charts=[];
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,D}))}catch(e){}};
-const load=()=>{try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.D){S=x.S;D=x.D}}catch(e){}};
-function toast(m){const t=$('#toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.add('hidden'),2200)}
-function openM(h){$('#mbox').innerHTML=h;$('#modal').classList.remove('hidden');$('#modal').classList.add('flex');ic()}
-function closeM(){$('#modal').classList.add('hidden');$('#modal').classList.remove('flex')}
-const tbl=(h,r)=>`<div class="overflow-x-auto"><table class="w-full"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r.join('')}</tbody></table></div>`;
-const tr=c=>`<tr>${c.map(x=>`<td>${x}</td>`).join('')}</tr>`;
-const bd=(t,c)=>`<span class="bd ${c}">${t}</span>`;
-const G='bg-emerald-100 text-emerald-700',Y='bg-amber-100 text-amber-700',Rd='bg-red-100 text-red-700',B='bg-blue-100 text-blue-700',N='bg-slate-100 text-slate-600';
-
-/* ---------- Data sektor ---------- */
-const SEC={
-fnb:{n:'F&B',sub:'Kafe, Restoran & Franchise',ic:'coffee',mode:'pos',opLbl:'Kasir (POS)',
- d:'Food cost, bahan baku otomatis berkurang saat kasir transaksi, dan jadwal shift barista/koki.',
- inv:[['KP-01','Biji Kopi Arabika','Bahan','kg',140000,0,6,3],['SU-01','Susu UHT','Bahan','liter',18000,0,20,8],['GL-01','Gula Aren','Bahan','kg',32000,0,5,2],['RT-01','Roti Burger','Bahan','pcs',3500,0,60,20],['DG-01','Patty Daging','Bahan','pcs',9000,0,45,15],['NS-01','Beras','Bahan','kg',14000,0,25,10]],
- menu:[['Kopi Susu Gula Aren',22000,{'KP-01':.02,'SU-01':.15,'GL-01':.01}],['Americano',18000,{'KP-01':.015}],['Burger Klasik',35000,{'RT-01':1,'DG-01':1}],['Nasi Goreng Spesial',28000,{'NS-01':.2,'DG-01':.5}]],
- in:[['Penjualan kasir pagi',1850000],['Penjualan kasir siang',2640000],['Pesanan online',980000]],out:[['Belanja bahan baku',1200000],['Listrik & gas',350000]]},
-retail:{n:'Retail & Grosir',sub:'Distro, Minimarket & Grosir',ic:'store',mode:'pos',opLbl:'Kasir (POS)',
- d:'Stok produk, SKU, peringatan barang hampir habis (low stock alert), dan pencatatan pembelian supplier.',
- inv:[['KS-001','Kaos Oversize Hitam','Apparel','pcs',55000,99000,24,10],['CL-014','Celana Cargo','Apparel','pcs',90000,159000,4,8],['SN-203','Sneakers Lokal','Footwear','pair',180000,329000,12,5],['IM-010','Indomie Goreng (dus)','Grosir','dus',98000,112000,18,6],['MN-021','Minyak Goreng 2L','Grosir','pcs',31000,36000,3,10]],
- in:[['Penjualan toko',3200000],['Penjualan grosir',4750000]],out:[['Belanja supplier',3100000],['Operasional toko',420000]]},
-prop:{n:'Properti & Kos',sub:'Kos Eksklusif & Kontrakan',ic:'building-2',mode:'unit',opLbl:'Unit & Tagihan',
- d:'Status okupansi kamar, tagihan sewa, pengingat WhatsApp, dan perawatan fasilitas.',
- inv:[['LP-01','Lampu LED 12W','Fasilitas','pcs',22000,0,14,6],['GL-02','Galon Dispenser','Fasilitas','pcs',19000,0,3,5],['CT-05','Cat Tembok 5kg','Perawatan','kaleng',95000,0,4,2],['FR-03','Freon AC R32','Perawatan','tabung',180000,0,2,1]],
- units:[['A-01','Terisi','Budi S.',1800000],['A-02','Tersedia','',1800000],['A-03','Jatuh Tempo','Maya L.',1800000],['A-04','Terisi','Andi K.',1900000],['B-01','Perbaikan','',2200000],['B-02','Terisi','Dewi R.',2200000],['B-03','Tersedia','',2200000],['B-04','Jatuh Tempo','Rudi H.',2200000]],
- in:[['Sewa kamar A-01',1800000],['Sewa kamar B-02',2200000],['Sewa kamar A-04',1900000]],out:[['Listrik & air',650000],['Servis AC',400000]]},
-konv:{n:'Konveksi & Manufaktur',sub:'Konveksi, Manufaktur & Agribisnis',ic:'factory',mode:'board',opLbl:'Work Order',
- d:'Pelacakan progres produksi (Work Order), bahan baku, dan upah borongan/harian.',
- inv:[['KN-30','Kain Cotton Combed 30s','Bahan','kg',85000,0,120,40],['BN-01','Benang Jahit','Bahan','cone',12000,0,9,10],['KC-02','Kancing Baju','Aksesoris','gross',28000,0,30,10],['PK-01','Plastik Packing','Packing','pak',15000,0,25,8]],
- orders:[['Seragam Batik 120 pcs — SMK Nusa',18500000,1],['Kaos Event 300 pcs — Komunitas Run',21000000,0],['Jaket Bomber 50 pcs — Distro Arka',9750000,2],['Kemeja PDL 80 pcs — CV Tirta',12400000,3]],
- in:[['DP order seragam',6500000],['Pelunasan kaos event',4200000]],out:[['Kain & benang',3800000],['Upah borongan',1500000]]},
-jasa:{n:'Jasa, Klinik & Agensi',sub:'Proyek, Layanan & Klien',ic:'briefcase-medical',mode:'board',opLbl:'Proyek & Layanan',
- d:'Manajemen proyek/klien, penjadwalan layanan, invoicing, dan komisi tim.',
- inv:[['KT-01','Kertas A4 (rim)','ATK','rim',52000,0,10,4],['TN-02','Tinta Printer','ATK','botol',65000,0,2,3],['MS-01','Masker Medis','Medis','box',35000,0,15,5],['SG-01','Sarung Tangan','Medis','box',60000,0,6,3]],
- orders:[['Website Company Profile — PT Maju',12000000,1],['Jadwal Terapi (batch) — Klinik Sehat',3500000,0],['Audit Digital Marketing — Kafe Senja',5000000,2],['Branding Kit — Toko Laris',7500000,3]],
- in:[['Invoice proyek website',8500000],['Layanan konsultasi klinik',2150000]],out:[['Biaya iklan',1200000],['Operasional kantor',600000]]}
-};
-const STG=['Antrean','Proses','Quality Control','Selesai'];
-const PAYRATE={ot:20000,late:25000};
-
-function seed(k){const c=SEC[k],t=td();
- const inv=c.inv.map(([sku,name,cat,unit,buy,sell,stock,min])=>({sku,name,cat,unit,buy,sell,stock,min}));
- const menu=c.menu?c.menu.map(([n,p,r])=>({n,p,r})):inv.filter(i=>i.sell).map(i=>({n:i.name,p:i.sell,r:{[i.sku]:1}}));
- const sold={};menu.forEach((m,i)=>sold[m.n]=[40,26,18,24,12][i%5]);
- const ledger=[];c.in.forEach(x=>ledger.push({d:t,t:'in',desc:x[0],amt:x[1]}));c.out.forEach(x=>ledger.push({d:t,t:'out',desc:x[0],amt:x[1]}));
- const si=c.in.reduce((a,b)=>a+b[1],0),so=c.out.reduce((a,b)=>a+b[1],0);
- return{k,date:t,inv,menu,sold,ledger,
-  rev:[.8,.7,.95,.85,1.05,1.3].map(f=>Math.round(si*f/1e4)*1e4),exp:[.9,.8,1,.85,1.1,1.2].map(f=>Math.round(so*f/1e4)*1e4),
-  units:(c.units||[]).map(([id,st,ten,rent])=>({id,st,ten,rent})),
-  orders:(c.orders||[]).map(([n,v,st],i)=>({id:i+1,n,v,st,paid:st===3})),
-  staff:[
-   {n:'Rina Putri',role:'Kasir / Staf',base:3200000,allow:400000,ot:0,late:0,in:'',out:'',st:'Belum Absen',loc:''},
-   {n:'Dimas Pratama',role:'Supervisor',base:4500000,allow:600000,ot:6,late:0,in:'07:52',out:'',st:'Hadir Tepat Waktu',loc:'-7.9466, 112.6150'},
-   {n:'Siti Aisyah',role:'Admin',base:3500000,allow:400000,ot:2,late:2,in:'08:21',out:'',st:'Terlambat',loc:'-7.9466, 112.6150'},
-   {n:'Bagus Wicaksono',role:'Gudang',base:3100000,allow:350000,ot:4,late:1,in:'07:58',out:'',st:'Hadir Tepat Waktu',loc:'-7.9466, 112.6150'},
-   {n:'Intan Maharani',role:'Layanan',base:3000000,allow:300000,ot:0,late:0,in:'',out:'',st:'Izin',loc:'—'}],
-  leaves:[],
-  tasks:[['Cek kebersihan area kerja',0],['Cek dan catat stok pembuka',0],['Siapkan peralatan sesuai SOP',0],['Laporkan kendala ke supervisor',0],['Rekap transaksi akhir shift',0]].map(x=>({t:x[0],d:x[1]}))};
-}
-const pay=e=>e.base+e.allow+e.ot*PAYRATE.ot-e.late*PAYRATE.late;
-const stat=i=>i.stock<=0?['Habis',Rd]:i.stock<=i.min?['Menipis',Y]:['Aman',G];
-const today=t=>D.ledger.filter(x=>x.d===td()&&x.t===t).reduce((a,b)=>a+b.amt,0);
-const present=()=>D.staff.filter(e=>e.st.startsWith('Hadir')||e.st==='Terlambat').length;
-
-/* ---------- Navigasi & tampilan ---------- */
-function show(){
- const app=S.view==='app'&&D;
- $('#land').classList.toggle('hidden',!!app);$('#app').classList.toggle('hidden',!app);
- if(app){
-  $('#secName').textContent=SEC[D.k].n;
-  const c=SEC[D.k];
-  const nav=S.role==='owner'?[['dash','layout-dashboard','Dasbor Eksekutif'],['ops',c.mode==='pos'?'shopping-cart':c.mode==='unit'?'building':'kanban-square',c.opLbl],['inv','package','Inventaris'],['hr','users','HRIS & Payroll'],['fin','wallet','Keuangan'],['appr','check-square','Persetujuan']]
-   :[['clock','clock','Absensi Digital'],['slip','receipt','Slip Gaji'],['leave','calendar-plus','Cuti, Izin & Lembur'],['task','list-checks','Tugas & Shift']];
-  if(!nav.some(n=>n[0]===S.page))S.page=nav[0][0];
-  $('#navL').innerHTML=nav.map(n=>`<button class="nav ${S.page===n[0]?'!bg-[#2563EB] !text-white':''}" onclick="go('${n[0]}')"><i data-lucide="${n[1]}" class="w-4 h-4"></i>${n[2]}${n[0]==='appr'&&pend()?` <span class="ml-auto bd ${Y}">${pend()}</span>`:''}</button>`).join('');
-  $('#roleSw').innerHTML=['owner','staff'].map(r=>`<button class="px-3 py-1.5 rounded-md ${S.role===r?'bg-[#2563EB] text-white':'text-slate-600'}" onclick="setRole('${r}')">${r==='owner'?'Owner / Admin':'Karyawan'}</button>`).join('');
-  render();
- }
- ic();save();
-}
-const pend=()=>D.leaves.filter(l=>l.st==='Menunggu Persetujuan').length;
-function go(p){S.page=p;drawer(false);show();scrollTo(0,0)}
-function setRole(r){S.role=r;S.page=r==='owner'?'dash':'clock';show()}
-function drawer(o){$('#side').classList.toggle('-translate-x-full',!o);$('#ov').classList.toggle('hidden',!o)}
-function start(k){D=seed(k);cart={};S={view:'app',role:'owner',page:'dash'};closeM();show();scrollTo(0,0)}
-function resetDemo(){D=seed(D.k);cart={};show();toast('Data demo dikembalikan ke awal')}
-function goHome(){S.view='land';show();scrollTo(0,0)}
-function openSel(){openM(`<h3 class="text-xl font-extrabold mb-1">Pilih sektor bisnis</h3><p class="text-sm text-slate-500 mb-4">Demo akan menyesuaikan data dan fitur dengan sektor yang dipilih.</p>
- <div class="space-y-2">${Object.entries(SEC).map(([k,c])=>`<button class="w-full text-left border border-slate-200 rounded-xl p-3 hover:border-[#2563EB] hover:bg-blue-50 flex gap-3" onclick="start('${k}')"><i data-lucide="${c.ic}" class="text-[#2563EB] shrink-0 mt-0.5"></i><span><b class="block">${c.n} <span class="font-normal text-slate-500 text-xs">— ${c.sub}</span></b><span class="text-xs text-slate-500">${c.d}</span></span></button>`).join('')}</div>
- <button class="btn2 w-full mt-4" onclick="closeM()">Tutup</button>`)}
-
-/* ---------- Halaman ---------- */
-const kc=(l,v,cl='')=>`<div class="card"><div class="text-xs text-slate-500">${l}</div><div class="hd text-2xl font-bold mt-1 ${cl}">${v}</div></div>`;
-const head=(t,a='')=>`<div class="flex flex-wrap items-center justify-between gap-2 mb-4"><h2 class="text-xl font-extrabold">${t}</h2><div class="flex gap-2">${a}</div></div>`;
-const PG={
-dash(){const o=today('in'),e=today('out'),c=SEC[D.k];
- const al=[];D.inv.forEach(i=>{const s=stat(i);if(s[0]!=='Aman')al.push([s[0]==='Habis'?Rd:Y,`Stok ${i.name} ${s[0]==='Habis'?'habis':'tersisa '+i.stock+' '+i.unit}`])});
- D.units.filter(u=>u.st==='Jatuh Tempo').forEach(u=>al.push([Rd,`Kamar ${u.id} jatuh tempo pembayaran hari ini`]));
- D.staff.filter(s=>s.st==='Terlambat').forEach(s=>al.push([Y,`${s.n} terlambat masuk hari ini`]));
- if(pend())al.push([B,`${pend()} pengajuan karyawan menunggu persetujuan Anda`]);
- return head('Dasbor Eksekutif')+`<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">${kc('Omzet hari ini',rp(o))}${kc('Laba bersih estimasi',rp(o-e),o-e<0?'text-red-600':'text-emerald-600')}${kc('Pengeluaran operasional',rp(e))}${kc('Kehadiran karyawan',Math.round(present()/D.staff.length*100)+'%')}</div>
- <div class="grid lg:grid-cols-3 gap-4 mt-4"><div class="card lg:col-span-2"><div class="font-semibold text-sm mb-2">Pendapatan vs pengeluaran, 7 hari terakhir</div><div class="h-64"><canvas id="c1"></canvas></div></div>
- <div class="card"><div class="font-semibold text-sm mb-2">${c.mode==='unit'?'Okupansi unit':c.mode==='board'?'Status order':'Kategori terlaris'}</div><div class="h-64"><canvas id="c2"></canvas></div></div></div>
- <div class="card mt-4"><div class="font-semibold text-sm mb-3">Smart alerts</div>${al.length?al.map(a=>`<div class="flex gap-2 items-center py-1.5 text-sm">${bd('!',a[0])}${a[1]}</div>`).join(''):'<p class="text-sm text-slate-500">Semua aman. Tidak ada peringatan.</p>'}</div>`},
-ops(){const m=SEC[D.k].mode;return m==='pos'?PG.pos():m==='unit'?PG.unit():PG.board()},
-pos(){const tot=D.menu.reduce((a,m)=>a+(cart[m.n]||0)*m.p,0);
- return head('Kasir (POS) Mini')+`<div class="grid lg:grid-cols-3 gap-4"><div class="lg:col-span-2 grid sm:grid-cols-2 gap-3">${D.menu.map((m,i)=>{const ok=Object.entries(m.r).every(([s,q])=>(D.inv.find(x=>x.sku===s)||{stock:0}).stock>=q);return `<button class="card text-left hover:border-[#2563EB] ${ok?'':'opacity-50'}" ${ok?'':'disabled'} onclick="addCart(${i})"><b class="text-sm">${m.n}</b><div class="text-[#2563EB] font-bold">${rp(m.p)}</div><div class="text-xs text-slate-500">${ok?'Tersedia':'Stok tidak cukup'}</div></button>`}).join('')}</div>
- <div class="card h-fit"><div class="font-semibold mb-3">Transaksi baru</div>${Object.keys(cart).length?Object.entries(cart).map(([n,q])=>`<div class="flex justify-between text-sm py-1"><span>${n} × ${q}</span><span>${rp(q*D.menu.find(m=>m.n===n).p)}</span></div>`).join(''):'<p class="text-sm text-slate-500">Klik menu/produk untuk menambah ke keranjang.</p>'}
- <div class="border-t mt-3 pt-3 flex justify-between font-bold"><span>Total</span><span>${rp(tot)}</span></div>
- <button class="btn w-full mt-3" ${tot?'':'disabled'} onclick="checkout()">Selesaikan Transaksi</button><button class="btn2 w-full mt-2" onclick="cart={};render()">Kosongkan</button></div></div>`},
-unit(){return head('Unit & Tagihan Sewa')+`<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">${D.units.map((u,i)=>{const cl={Tersedia:G,Terisi:B,'Jatuh Tempo':Rd,Perbaikan:Y}[u.st];return `<div class="card"><div class="flex justify-between"><b>${u.id}</b>${bd(u.st,cl)}</div><div class="text-sm text-slate-500 mt-1">${u.ten||'—'}</div><div class="text-sm font-semibold">${rp(u.rent)}/bln</div>
- <div class="mt-3 flex flex-col gap-1.5">${u.st==='Jatuh Tempo'?`<button class="btn btn-s" onclick="waRemind(${i})">Kirim Pengingat Tagihan WA</button><button class="btn2 btn-s" onclick="payUnit(${i})">Konfirmasi Pembayaran</button>`:u.st==='Perbaikan'?`<button class="btn2 btn-s" onclick="fixUnit(${i})">Tandai Selesai Perbaikan</button>`:u.st==='Terisi'?`<button class="btn2 btn-s" onclick="dueUnit(${i})">Terbitkan Tagihan</button>`:'<span class="text-xs text-slate-400">Siap disewakan</span>'}</div></div>`}).join('')}</div>`},
-board(){return head('Papan '+SEC[D.k].opLbl)+`<div class="grid md:grid-cols-4 gap-3">${STG.map((s,si)=>`<div class="bg-slate-100 rounded-xl p-3"><div class="text-sm font-bold mb-2">${s} <span class="text-slate-400">(${D.orders.filter(o=>o.st===si).length})</span></div>${D.orders.filter(o=>o.st===si).map(o=>`<div class="card !p-3 mb-2"><div class="text-sm font-semibold">${o.n}</div><div class="text-xs text-slate-500 mb-2">${rp(o.v)}</div><div class="flex gap-1">${si>0?`<button class="btn2 btn-s" onclick="mv(${o.id},-1)">◀</button>`:''}${si<3?`<button class="btn btn-s" onclick="mv(${o.id},1)">Lanjut ▶</button>`:bd('Selesai',G)}</div></div>`).join('')}</div>`).join('')}</div>`},
-inv(){return head('Inventaris & Gudang',`<button class="btn btn-s" onclick="restockM()">+ Tambah Stok Masuk (Restock)</button><button class="btn2 btn-s" onclick="itemM()">+ Tambah Item Baru</button>`)+`<div class="card !p-0">${tbl(['SKU','Barang','Kategori','Stok','Satuan','Harga Beli','Status'],D.inv.map(i=>{const s=stat(i);return tr([i.sku,i.name,i.cat,`<b>${+i.stock.toFixed(2)}</b>`,i.unit,rp(i.buy),bd(s[0],s[1])])}))}</div>`},
-hr(){const dn=D.tasks.filter(t=>t.d).length;
- return head('HRIS, Absensi & Payroll')+`<div class="card !p-0 mb-4"><div class="p-4 font-semibold text-sm">Rekap absensi hari ini</div>${tbl(['Karyawan','Jabatan','Masuk','Pulang','Lokasi GPS (simulasi)','Status'],D.staff.map(e=>tr([e.n,e.role,e.in||'—',e.out||'—',e.loc||'—',bd(e.st,e.st==='Terlambat'?Y:e.st==='Izin'?B:e.st==='Belum Absen'?N:G)])))}</div>
- <div class="card !p-0 mb-4"><div class="p-4 flex justify-between items-center"><span class="font-semibold text-sm">Penggajian bulan ini</span><button class="btn btn-s" onclick="payAll()">Bayar Gaji Semua</button></div>${tbl(['Karyawan','Pokok','Tunjangan','Lembur','Potongan telat','Take Home Pay',''],D.staff.map((e,i)=>tr([e.n,rp(e.base),rp(e.allow),rp(e.ot*PAYRATE.ot),'-'+rp(e.late*PAYRATE.late),`<b>${rp(pay(e))}</b>`,`<button class="btn2 btn-s" onclick="slipM(${i})">Lihat Detail Slip Gaji</button>`])))}</div>
- <div class="card"><div class="text-sm font-semibold mb-1">Progres tugas harian (SOP)</div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:${dn/D.tasks.length*100}%"></div></div><div class="text-xs text-slate-500 mt-1">${dn} dari ${D.tasks.length} tugas selesai dilaporkan karyawan</div></div>`},
-fin(){const o=today('in'),e=today('out');
- return head('Laporan Keuangan & Arus Kas',`<button class="btn btn-s" onclick="expM()">+ Catat Pengeluaran Operasional</button>`)+`<div class="grid grid-cols-3 gap-4 mb-4">${kc('Kas masuk',rp(o),'text-emerald-600')}${kc('Kas keluar',rp(e),'text-red-600')}${kc('Saldo kas bersih',rp(o-e))}</div>
- <div class="card !p-0">${tbl(['Tanggal','Keterangan','Masuk','Keluar'],D.ledger.slice().reverse().map(x=>tr([x.d,x.desc,x.t==='in'?`<span class="text-emerald-600 font-semibold">${rp(x.amt)}</span>`:'',x.t==='out'?`<span class="text-red-600 font-semibold">${rp(x.amt)}</span>`:''])))}</div>`},
-appr(){return head('Persetujuan Karyawan')+`<div class="card !p-0">${D.leaves.length?tbl(['Karyawan','Jenis','Tanggal','Durasi','Keterangan','Status',''],D.leaves.map((l,i)=>tr([D.staff[l.e].n,l.type,l.date,l.dur,l.note||'—',bd(l.st,l.st==='Disetujui'?G:l.st==='Ditolak'?Rd:Y),l.st==='Menunggu Persetujuan'?`<button class="btn btn-s" onclick="decide(${i},1)">Approve</button> <button class="btn2 btn-s" onclick="decide(${i},0)">Reject</button>`:''])))
- :'<p class="p-6 text-sm text-slate-500">Belum ada pengajuan. Beralih ke Mode Karyawan, ajukan cuti/izin/lembur, lalu kembali ke sini untuk menyetujuinya.</p>'}</div>`},
-clock(){const e=D.staff[0];
- return head('Absensi Digital')+`<div class="card text-center max-w-md"><div class="text-sm text-slate-500">Halo, ${e.n} — ${new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</div><div id="clk" class="hd text-5xl font-extrabold my-4">--:--:--</div>
- <div class="text-sm bg-emerald-50 text-emerald-700 rounded-lg p-2 mb-4"><i data-lucide="map-pin" class="inline w-4 h-4"></i> Terdeteksi di Cabang Soekarno-Hatta, Malang (simulasi)</div>
- <button class="btn w-full !py-4 !text-base mb-2" ${e.in?'disabled':''} onclick="clockIn()">ABSEN MASUK SEKARANG</button>
- <button class="btn2 w-full !py-4 !text-base" ${!e.in||e.out?'disabled':''} onclick="clockOut()">ABSEN PULANG</button>
- <div class="text-sm mt-4 text-slate-600">Masuk: <b>${e.in||'—'}</b> · Pulang: <b>${e.out||'—'}</b> · ${bd(e.st,e.st==='Terlambat'?Y:e.st==='Belum Absen'?N:G)}</div></div>`},
-slip(){const e=D.staff[0];return head('Slip Gaji & Riwayat Penghasilan')+`<div class="card max-w-md">${slipBody(0)}<button class="btn2 w-full mt-3" onclick="slipM(0)">Buka Slip Digital</button></div>`},
-leave(){const mine=D.leaves.map((l,i)=>({...l,i})).filter(l=>l.e===0);
- return head('Pengajuan Cuti, Izin & Lembur')+`<div class="grid md:grid-cols-2 gap-4"><div class="card"><label class="text-xs font-semibold">Jenis pengajuan</label><select id="lt" class="inp"><option>Cuti</option><option>Izin Sakit</option><option>Klaim Lembur</option></select>
- <label class="text-xs font-semibold">Tanggal</label><input id="ld" type="date" class="inp" value="${td()}"><label class="text-xs font-semibold">Durasi (hari / jam lembur)</label><input id="ldu" type="number" min="1" value="1" class="inp"><label class="text-xs font-semibold">Keterangan</label><input id="ln" class="inp" placeholder="Alasan singkat"><button class="btn w-full" onclick="submitLeave()">Kirim Pengajuan</button></div>
- <div class="card"><div class="font-semibold text-sm mb-2">Riwayat pengajuan saya</div>${mine.length?mine.map(l=>`<div class="flex justify-between text-sm py-1.5 border-b border-slate-100"><span>${l.type} · ${l.date}</span>${bd(l.st,l.st==='Disetujui'?G:l.st==='Ditolak'?Rd:Y)}</div>`).join(''):'<p class="text-sm text-slate-500">Belum ada pengajuan.</p>'}</div></div>`},
-task(){return head('Tugas Harian & Jadwal Shift')+`<div class="grid md:grid-cols-2 gap-4"><div class="card"><div class="font-semibold text-sm mb-2">Checklist SOP hari ini</div>${D.tasks.map((t,i)=>`<label class="flex items-center gap-2 py-1.5 text-sm cursor-pointer"><input type="checkbox" class="w-4 h-4" ${t.d?'checked':''} onchange="tick(${i})"><span class="${t.d?'line-through text-slate-400':''}">${t.t}</span></label>`).join('')}</div>
- <div class="card !p-0"><div class="p-4 font-semibold text-sm">Jadwal shift minggu ini</div>${tbl(['Hari','Shift','Jam'],[['Senin–Rabu','Pagi','07:00–15:00'],['Kamis–Jumat','Siang','13:00–21:00'],['Sabtu','Pagi','07:00–15:00'],['Minggu','Libur','—']].map(tr))}</div></div>`}
-};
-function render(){charts.forEach(c=>c.destroy());charts=[];$('#main').innerHTML=PG[S.page]();ic();
- if(S.page==='dash')drawCharts();
- clearInterval(render.t);if(S.page==='clock'){const u=()=>{const e=$('#clk');if(e)e.textContent=new Date().toLocaleTimeString('id-ID')};u();render.t=setInterval(u,1000)}}
-function drawCharts(){
- const lb=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);return d.toLocaleDateString('id-ID',{weekday:'short'})});
- charts.push(new Chart($('#c1'),{type:'line',data:{labels:lb,datasets:[{label:'Pendapatan',data:[...D.rev,today('in')],borderColor:'#2563EB',backgroundColor:'#2563EB22',fill:true,tension:.3},{label:'Pengeluaran',data:[...D.exp,today('out')],borderColor:'#EF4444',tension:.3}]},options:{maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>'Rp'+v/1e6+' jt'}}},plugins:{tooltip:{callbacks:{label:c=>c.dataset.label+': '+rp(c.parsed.y)}}}}}));
- const m=SEC[D.k].mode;let l,v;
- if(m==='unit'){l=['Tersedia','Terisi','Jatuh Tempo','Perbaikan'];v=l.map(s=>D.units.filter(u=>u.st===s).length)}
- else if(m==='board'){l=STG;v=STG.map((s,i)=>D.orders.filter(o=>o.st===i).length)}
- else{const e=Object.entries(D.sold).sort((a,b)=>b[1]-a[1]);l=e.map(x=>x[0]);v=e.map(x=>x[1])}
- charts.push(new Chart($('#c2'),{type:'doughnut',data:{labels:l,datasets:[{data:v,backgroundColor:['#2563EB','#10B981','#F59E0B','#EF4444','#6366F1']}]},options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom'}}}}));
-}
-
-/* ---------- Aksi ---------- */
-function addCart(i){const m=D.menu[i];cart[m.n]=(cart[m.n]||0)+1;render()}
-function checkout(){
- for(const [n,q] of Object.entries(cart)){const m=D.menu.find(x=>x.n===n);for(const [s,r] of Object.entries(m.r)){const it=D.inv.find(x=>x.sku===s);if(!it||it.stock<r*q)return toast('Stok '+(it?it.name:s)+' tidak cukup')}}
- let tot=0;for(const [n,q] of Object.entries(cart)){const m=D.menu.find(x=>x.n===n);Object.entries(m.r).forEach(([s,r])=>D.inv.find(x=>x.sku===s).stock-=r*q);D.sold[n]=(D.sold[n]||0)+q;tot+=m.p*q}
- D.ledger.push({d:td(),t:'in',desc:'Transaksi kasir',amt:tot});cart={};toast('Transaksi '+rp(tot)+' berhasil. Stok & omzet diperbarui');show()}
-function waRemind(i){const u=D.units[i];window.open('https://wa.me/?text='+encodeURIComponent(`Halo ${u.ten}, pengingat tagihan sewa kamar ${u.id} sebesar ${rp(u.rent)} telah jatuh tempo. Terima kasih.`),'_blank')}
-function payUnit(i){const u=D.units[i];u.st='Terisi';D.ledger.push({d:td(),t:'in',desc:'Sewa kamar '+u.id,amt:u.rent});toast('Pembayaran dikonfirmasi');show()}
-function fixUnit(i){D.units[i].st='Tersedia';toast('Unit siap disewakan');show()}
-function dueUnit(i){D.units[i].st='Jatuh Tempo';toast('Tagihan diterbitkan');show()}
-function mv(id,d){const o=D.orders.find(x=>x.id===id);o.st+=d;if(o.st===3&&!o.paid){o.paid=true;D.ledger.push({d:td(),t:'in',desc:'Pelunasan: '+o.n,amt:o.v});toast('Order selesai, pendapatan dicatat')}show()}
-function restockM(){openM(`<h3 class="font-bold text-lg mb-3">Stok Masuk (Restock)</h3><label class="text-xs font-semibold">Barang</label><select id="rs" class="inp">${D.inv.map((i,x)=>`<option value="${x}">${i.name} (${i.stock} ${i.unit})</option>`).join('')}</select><label class="text-xs font-semibold">Jumlah masuk</label><input id="rq" type="number" min="1" value="10" class="inp"><div class="flex gap-2"><button class="btn" onclick="restock()">Simpan</button><button class="btn2" onclick="closeM()">Batal</button></div>`)}
-function restock(){const i=D.inv[+$('#rs').value],q=+$('#rq').value;if(!(q>0))return toast('Jumlah tidak valid');i.stock+=q;D.ledger.push({d:td(),t:'out',desc:`Restock ${i.name} ×${q}`,amt:q*i.buy});closeM();toast('Stok bertambah, pembelian dicatat di kas');show()}
-function itemM(){openM(`<h3 class="font-bold text-lg mb-3">Tambah Item Baru</h3><input id="n1" class="inp" placeholder="Nama barang"><input id="n2" class="inp" placeholder="SKU (mis. XX-99)"><input id="n3" class="inp" placeholder="Kategori"><input id="n4" class="inp" placeholder="Satuan (pcs, kg, ...)"><input id="n5" type="number" class="inp" placeholder="Harga beli (Rp)"><input id="n6" type="number" class="inp" placeholder="Stok awal"><input id="n7" type="number" class="inp" placeholder="Batas stok menipis"><div class="flex gap-2"><button class="btn" onclick="addItem()">Simpan</button><button class="btn2" onclick="closeM()">Batal</button></div>`)}
-function addItem(){const v=i=>$('#n'+i).value.trim();if(!v(1)||!v(2))return toast('Nama dan SKU wajib diisi');D.inv.push({name:v(1),sku:v(2),cat:v(3)||'Umum',unit:v(4)||'pcs',buy:+v(5)||0,sell:0,stock:+v(6)||0,min:+v(7)||0});closeM();toast('Item ditambahkan');show()}
-function expM(){openM(`<h3 class="font-bold text-lg mb-3">Catat Pengeluaran Operasional</h3><input id="e1" class="inp" placeholder="Keterangan (mis. Bayar listrik)"><input id="e2" type="number" class="inp" placeholder="Nominal (Rp)"><div class="flex gap-2"><button class="btn" onclick="addExp()">Simpan</button><button class="btn2" onclick="closeM()">Batal</button></div>`)}
-function addExp(){const d=$('#e1').value.trim(),a=+$('#e2').value;if(!d||!(a>0))return toast('Isi keterangan dan nominal');D.ledger.push({d:td(),t:'out',desc:d,amt:a});closeM();toast('Pengeluaran dicatat, saldo kas berkurang');show()}
-function payAll(){const t=D.staff.reduce((a,e)=>a+pay(e),0);D.ledger.push({d:td(),t:'out',desc:'Penggajian karyawan',amt:t});toast('Gaji '+rp(t)+' dicatat di arus kas');show()}
-function slipBody(i){const e=D.staff[i],r=(a,b,c='')=>`<div class="flex justify-between py-1.5 border-b border-slate-100 text-sm ${c}"><span>${a}</span><span>${b}</span></div>`;
- return `<div class="hd font-bold">Slip Gaji — ${new Date().toLocaleDateString('id-ID',{month:'long',year:'numeric'})}</div><div class="text-xs text-slate-500 mb-3">${e.n} · ${e.role} · PT ZHEDVANOIS CREATIVE AGENCY</div>${r('Gaji pokok',rp(e.base))}${r('Tunjangan',rp(e.allow))}${r(`Lembur (${e.ot} jam)`,rp(e.ot*PAYRATE.ot))}${r(`Potongan terlambat (${e.late}×)`,'-'+rp(e.late*PAYRATE.late),'text-red-600')}${r('Take Home Pay',rp(pay(e)),'font-bold text-base')}`}
-function slipM(i){openM(slipBody(i)+`<div class="flex gap-2 mt-4 noprint"><button class="btn" onclick="print()">Cetak Slip</button><button class="btn2" onclick="closeM()">Tutup</button></div>`)}
-function clockIn(){const e=D.staff[0],t=tm();e.in=t;e.loc='-7.9466, 112.6150';if(t>'08:00'){e.st='Terlambat';e.late++}else e.st='Hadir Tepat Waktu';toast('Absen masuk tercatat '+t+' di database Owner');show()}
-function clockOut(){D.staff[0].out=tm();toast('Absen pulang tercatat');show()}
-function submitLeave(){const g=i=>$(i).value;D.leaves.push({e:0,type:g('#lt'),date:g('#ld'),dur:+g('#ldu')||1,note:g('#ln'),st:'Menunggu Persetujuan'});toast('Pengajuan terkirim: Menunggu Persetujuan');show()}
-function decide(i,ok){const l=D.leaves[i];l.st=ok?'Disetujui':'Ditolak';if(ok&&l.type==='Klaim Lembur')D.staff[l.e].ot+=l.dur;toast('Pengajuan '+l.st.toLowerCase());show()}
-function tick(i){D.tasks[i].d=D.tasks[i].d?0:1;show()}
-
-/* ---------- Init ---------- */
-$('#secCards').innerHTML=Object.entries(SEC).map(([k,c])=>`<div class="card flex flex-col"><i data-lucide="${c.ic}" class="text-[#2563EB] mb-3"></i><h3 class="font-bold">${c.n}</h3><div class="text-xs text-slate-400 mb-2">${c.sub}</div><p class="text-sm text-slate-500 flex-1">${c.d}</p><button class="btn btn-s mt-4" onclick="start('${k}')">Lihat Simulasi Demo</button></div>`).join('');
-$('#yr').textContent=new Date().getFullYear();
-load();if(D&&D.date!==td()){const k=D.k;D=seed(k)}
-window.addEventListener('load',()=>{show()});
-</script>
-</body>
-</html>
+const $=id=>document.getElementById(id),rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID'),KEY='zhedvanois_demo_v1';
+const SECT={
+fb:{n:'F&B (Kafe, Restoran & Franchise)',d:'Food cost, resep/bahan baku otomatis berkurang saat kasir transaksi, jadwal shift barista/koki.',ic:'coffee',type:'pos',loc:'Cabang Soekarno-Hatta, Malang',base:3850000,
+ items:[['Kopi Susu Gula Aren','FB-001','Menu',60,'gelas',9000,22000,15],['Americano','FB-002','Menu',45,'gelas',6000,18000,15],['Nasi Ayam Geprek','FB-003','Menu',30,'porsi',12000,28000,10],['Croissant','FB-004','Menu',20,'pcs',8000,20000,8],['Biji Kopi Arabika','FB-101','Bahan',2,'kg',120000,0,4],['Susu UHT','FB-102','Bahan',18,'liter',18000,0,10]],alerts:['Stok Biji Kopi Arabika tersisa 2 kg','Susu UHT mendekati batas minimum']},
+rt:{n:'Retail, Distro & Minimarket',d:'Stok multi-cabang, barcode/SKU, low stock alert, utang-piutang supplier.',ic:'shopping-bag',type:'pos',loc:'Cabang Soekarno-Hatta, Malang',base:6200000,
+ items:[['Kaos Polos Premium','RT-001','Apparel',48,'pcs',45000,89000,12],['Hoodie Distro','RT-002','Apparel',9,'pcs',110000,199000,10],['Minyak Goreng 2L','RT-003','Sembako',70,'pcs',32000,38000,20],['Beras 5kg','RT-004','Sembako',4,'sak',62000,72000,10],['Snack Mix','RT-005','Snack',120,'pcs',3500,6000,30]],alerts:['Hoodie Distro menipis (9 pcs)','Beras 5kg hampir habis','Utang supplier Rp4.500.000 jatuh tempo besok']},
+pr:{n:'Properti, Kos Eksklusif & Kontrakan',d:'Status okupansi kamar, tagihan sewa otomatis, jadwal maintenance, komisi marketing.',ic:'building-2',type:'units',loc:'Kos Eksklusif, Malang',base:4500000,
+ items:[['AC Split Cadangan','PR-001','Fasilitas',3,'unit',2800000,0,1],['Lampu LED','PR-002','Perlengkapan',24,'pcs',25000,0,10],['Cat Tembok','PR-003','Perawatan',2,'kaleng',180000,0,3]],alerts:['Kamar B-04 jatuh tempo pembayaran hari ini','Jadwal servis AC lantai 2 besok'],
+ units:[['A-01','Terisi',1800000],['A-02','Tersedia',1800000],['A-03','Terisi',1800000],['B-04','Jatuh Tempo',2200000],['B-05','Terisi',2200000],['B-06','Perbaikan',2200000]]},
+mf:{n:'Konveksi, Manufaktur & Agribisnis',d:'Progres produksi (Work Order), kalkulasi HPP, upah borongan/harian.',ic:'factory',type:'board',loc:'Workshop Malang',base:7800000,
+ items:[['Kain Cotton Combed 30s','MF-001','Bahan',140,'meter',38000,0,50],['Benang Jahit','MF-002','Bahan',8,'cone',22000,0,10],['Kancing','MF-003','Aksesoris',500,'pcs',300,0,200],['Label Brand','MF-004','Aksesoris',1000,'pcs',450,0,300]],alerts:['Benang Jahit menipis (8 cone)','WO-1042 deadline 2 hari lagi'],
+ board:[['WO-1041 Kaos Komunitas 200pcs','CV Maju Jaya',5200000,'Proses'],['WO-1042 Seragam Kantor 80pcs','PT Sinar',6400000,'Quality Control'],['WO-1043 Jaket Angkatan 50pcs','SMAN 3',4100000,'Antrean'],['WO-1040 Kemeja Batik 40pcs','Ibu Rina',3200000,'Selesai']],stages:['Antrean','Proses','Quality Control','Selesai']},
+js:{n:'Jasa, Klinik & Agensi',d:'Manajemen proyek/klien, penjadwalan layanan, invoicing otomatis, komisi tim.',ic:'briefcase',type:'board',loc:'Kantor Malang',base:5400000,
+ items:[['Lisensi Software Desain','JS-001','Operasional',5,'lisensi',450000,0,2],['Paket Hosting Klien','JS-002','Layanan',12,'paket',350000,0,4],['Alat Tulis Kantor','JS-003','Operasional',3,'paket',90000,0,5]],alerts:['Invoice Klinik Sehat jatuh tempo 3 hari','Alat Tulis Kantor menipis'],
+ board:[['Website Company Profile','PT Berkah',8500000,'Proses'],['Branding & Logo','Kafe Senja',4000000,'Antrean'],['Social Media 1 Bulan','Klinik Sehat',3500000,'Quality Control'],['Landing Page Promo','Toko Aira',2500000,'Selesai']],stages:['Antrean','Proses','Quality Control','Selesai']}};
+const FEATS=[['layout-dashboard','Dasbor Eksekutif','KPI, grafik, dan smart alert real-time.'],['receipt','Kasir & Transaksi','Stok & omzet update otomatis.'],['package','Smart Inventory','SKU, restock, status stok.'],['users','HRIS & Payroll','Absensi GPS dan slip gaji otomatis.']];
+const STAFF=[['Rina Putri','Kasir/Staff Operasional',3200000,400000],['Dimas Pratama','Supervisor',4200000,600000],['Salsa Amelia','Admin',3500000,450000],['Bagas Wicaksono','Operator',3000000,350000]];
+const TASKS=['Buka & cek kondisi area kerja','Cek stok dan catat selisih','Update laporan penjualan/progres','Bersihkan area & tutup shift'];
+let S=null;
+function init(sec){const c=SECT[sec],t=new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'});
+ S={sec,role:'owner',tab:'dash',items:JSON.parse(JSON.stringify(c.items)),units:c.units?JSON.parse(JSON.stringify(c.units)):[],board:c.board?JSON.parse(JSON.stringify(c.board)):[],
+ cash:[{d:'Penjualan awal hari',t:'in',a:c.base},{d:'Bayar listrik',t:'out',a:c.base*.12},{d:'Biaya iklan',t:'out',a:c.base*.08}],
+ att:[{n:'Dimas Pratama',in:'07:52',loc:'-7.9666, 112.6326',st:'Hadir Tepat Waktu'},{n:'Salsa Amelia',in:'08:21',loc:'-7.9666, 112.6326',st:'Terlambat'},{n:'Bagas Wicaksono',in:'-',loc:'-',st:'Izin'}],
+ leaves:[],tasks:TASKS.map(x=>false),clocked:false,cart:{}};save()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{const j=localStorage.getItem(KEY);if(j){S=JSON.parse(j);return true}}catch(e){}return false}
+// landing
+$('feats').innerHTML=FEATS.map(f=>`<div class="card"><i data-lucide="${f[0]}" class="text-blue-600"></i><h3 class="font-bold mt-2">${f[1]}</h3><p class="text-sm text-slate-600 mt-1">${f[2]}</p></div>`).join('');
+$('sectcards').innerHTML=Object.entries(SECT).map(([k,c])=>`<div class="card hover:shadow-lg transition"><i data-lucide="${c.ic}" class="text-blue-600"></i><h3 class="font-bold mt-2 text-sm">${c.n}</h3><p class="text-xs text-slate-600 mt-1">${c.d}</p><button class="btn mt-3" onclick="start('${k}')">Lihat Simulasi Demo</button></div>`).join('');
+$('selList').innerHTML=Object.entries(SECT).map(([k,c])=>`<button onclick="start('${k}')" class="text-left card hover:border-blue-500 flex gap-3"><i data-lucide="${c.ic}" class="text-blue-600 shrink-0"></i><span><b class="text-sm">${c.n}</b><br><span class="text-xs text-slate-600">${c.d}</span></span></button>`).join('');
+function openSel(){$('sel').classList.remove('hidden');lucide.createIcons()}function closeSel(){$('sel').classList.add('hidden')}
+function start(k){init(k);closeSel();$('land').classList.add('hidden');$('app').classList.remove('hidden');render()}
+function goHome(){$('app').classList.add('hidden');$('land').classList.remove('hidden');scrollTo(0,0)}
+function resetDemo(){if(confirm('Kembalikan data demo ke kondisi awal?')){const r=S.role;init(S.sec);S.role=r;render()}}
+function setRole(r){S.role=r;S.tab=r=='owner'?'dash':'absen';render()}
+const TABS={owner:[['dash','Dasbor','layout-dashboard'],['ops','Operasional','receipt'],['inv','Inventaris','package'],['hr','HRIS & Payroll','users'],['fin','Keuangan','wallet']],staff:[['absen','Absensi','clock'],['slip','Slip Gaji','banknote'],['cuti','Cuti/Izin/Lembur','calendar'],['tugas','Tugas & Shift','check-square']]};
+function go(t){S.tab=t;side.classList.add('-translate-x-full');render()}
+const sum=t=>S.cash.filter(c=>c.t==t).reduce((a,c)=>a+c.a,0);
+const stat=i=>i[3]<=0?['Habis','r']:i[3]<=i[7]?['Menipis','y']:['Aman','g'];
+const pay=(s,late)=>{const l=late?25000:0,ot=s[3]>0?150000:0;return{pokok:s[2],tun:s[3],ot,pot:l,thp:s[2]+s[3]+ot-l}};
+let ch=[];
+function render(){$('secName').textContent=SECT[S.sec].n;
+ $('rOwner').className='px-3 py-2 '+(S.role=='owner'?'bg-blue-600 text-white':'bg-white');$('rStaff').className='px-3 py-2 '+(S.role=='staff'?'bg-blue-600 text-white':'bg-white');
+ $('menu').innerHTML=TABS[S.role].map(t=>`<button onclick="go('${t[0]}')" class="nav w-full text-left px-3 py-2 rounded-lg flex gap-2 items-center hover:bg-slate-800 ${S.tab==t[0]?'on':''}"><i data-lucide="${t[2]}" class="w-4 h-4"></i>${t[1]}</button>`).join('');
+ ch.forEach(c=>c.destroy());ch=[];
+ $('main').innerHTML=({dash,ops,inv,hr,fin,absen,slip,cuti,tugas})[S.tab]();
+ if(S.tab=='dash')charts();lucide.createIcons();save()}
+const kpi=(l,v,c)=>`<div class="card"><p class="text-xs text-slate-500">${l}</p><p class="hd text-xl font-extrabold mt-1 ${c||''}">${v}</p></div>`;
+function dash(){const i=sum('in'),o=sum('out'),hadir=S.att.filter(a=>a.st.startsWith('Hadir')||a.st=='Terlambat').length,tot=S.att.length+(S.clocked?0:0);
+ const al=[...SECT[S.sec].alerts,...S.items.filter(x=>stat(x)[1]!='g').map(x=>`${x.name?x.name:x[0]} ${stat(x)[0].toLowerCase()} (${x[3]} ${x[4]})`)];
+ const pend=S.leaves.filter(l=>l.st=='Menunggu Persetujuan').length;
+ return `<div class="grid grid-cols-2 lg:grid-cols-4 gap-3">${kpi('Omzet Hari Ini',rp(i))}${kpi('Laba Bersih Estimasi',rp(i-o),'text-green-600')}${kpi('Pengeluaran Operasional',rp(o),'text-red-600')}${kpi('Kehadiran Karyawan',Math.round(hadir/S.att.length*100)+'%')}</div>
+ <div class="grid lg:grid-cols-3 gap-3 mt-3"><div class="card lg:col-span-2"><b class="text-sm">Pendapatan vs Pengeluaran (7 Hari)</b><canvas id="c1" height="120"></canvas></div><div class="card"><b class="text-sm">${SECT[S.sec].type=='units'?'Okupansi Unit':'Komposisi Stok'}</b><canvas id="c2"></canvas></div></div>
+ <div class="card mt-3"><b class="text-sm">Smart Alerts</b>${pend?`<div class="bd y mt-2 inline-block">${pend} pengajuan karyawan menunggu persetujuan (lihat HRIS)</div>`:''}<ul class="mt-2 space-y-1 text-sm">${al.map(a=>`<li class="bd y !rounded-lg !block">⚠ ${a}</li>`).join('')}</ul></div>`}
+function charts(){const b=SECT[S.sec].base,m=[.8,.95,.7,1.1,1.05,.9],inc=[...m.map(x=>b*x),sum('in')],out=[...m.map(x=>b*x*.35),sum('out')];
+ ch.push(new Chart($('c1'),{type:'line',data:{labels:['H-6','H-5','H-4','H-3','H-2','H-1','Hari ini'],datasets:[{label:'Pendapatan',data:inc,borderColor:'#2563EB',tension:.3},{label:'Pengeluaran',data:out,borderColor:'#ef4444',tension:.3}]}}));
+ let lb,dt;if(SECT[S.sec].type=='units'){lb=['Terisi','Tersedia','Jatuh Tempo','Perbaikan'];dt=lb.map(l=>S.units.filter(u=>u[1]==l).length)}else{const cs={};S.items.forEach(i=>cs[i[2]]=(cs[i[2]]||0)+i[3]);lb=Object.keys(cs);dt=Object.values(cs)}
+ ch.push(new Chart($('c2'),{type:'doughnut',data:{labels:lb,datasets:[{data:dt,backgroundColor:['#2563EB','#60a5fa','#f59e0b','#ef4444','#10b981']}]}}))}
+function ops(){const c=SECT[S.sec];
+ if(c.type=='pos'){const sell=S.items.map((x,i)=>[x,i]).filter(([x])=>x[6]>0),tot=Object.entries(S.cart).reduce((a,[i,q])=>a+S.items[i][6]*q,0);
+  return `<div class="grid lg:grid-cols-3 gap-3"><div class="card lg:col-span-2"><b>Kasir (POS) Mini</b><div class="grid sm:grid-cols-2 gap-2 mt-3">${sell.map(([x,i])=>`<button onclick="addCart(${i})" class="card text-left hover:border-blue-500"><b class="text-sm">${x[0]}</b><br><span class="text-xs text-slate-500">${rp(x[6])} · stok ${x[3]}</span></button>`).join('')}</div></div>
+  <div class="card"><b>Keranjang</b><ul class="text-sm mt-2 space-y-1">${Object.entries(S.cart).map(([i,q])=>`<li class="flex justify-between"><span>${q}× ${S.items[i][0]}</span><span>${rp(S.items[i][6]*q)}</span></li>`).join('')||'<li class="text-slate-400">Kosong</li>'}</ul><p class="hd font-bold mt-3">Total: ${rp(tot)}</p><button class="btn w-full mt-2" onclick="checkout()">Buat Transaksi Baru</button></div></div>`}
+ if(c.type=='units'){const cl={Terisi:'b',Tersedia:'g','Jatuh Tempo':'y',Perbaikan:'r'};
+  return `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">${S.units.map((u,i)=>`<div class="card"><div class="flex justify-between"><b>Kamar ${u[0]}</b><span class="bd ${cl[u[1]]}">${u[1]}</span></div><p class="text-sm text-slate-500 mt-1">${rp(u[2])}/bulan</p><div class="flex gap-2 mt-3 flex-wrap">${u[1]=='Jatuh Tempo'?`<button class="btn2" onclick="alert('Pengingat tagihan WhatsApp terkirim untuk kamar ${u[0]} (simulasi)')">Kirim Pengingat WA</button><button class="btn" onclick="payUnit(${i})">Konfirmasi Bayar</button>`:u[1]=='Tersedia'?`<button class="btn2" onclick="S.units[${i}][1]='Terisi';render()">Tandai Terisi</button>`:u[1]=='Perbaikan'?`<button class="btn2" onclick="S.units[${i}][1]='Tersedia';render()">Selesai Perbaikan</button>`:`<button class="btn2" onclick="S.units[${i}][1]='Jatuh Tempo';render()">Tagih Sewa</button>`}</div></div>`).join('')}</div>`}
+ return `<div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-3">${c.stages.map(st=>`<div class="bg-slate-100 rounded-xl p-2"><b class="text-xs uppercase text-slate-600">${st}</b>${S.board.map((o,i)=>o[3]==st?`<div class="card mt-2 !p-3"><b class="text-sm">${o[0]}</b><p class="text-xs text-slate-500">${o[1]} · ${rp(o[2])}</p><select class="mt-2" onchange="mv(${i},this.value)">${c.stages.map(s=>`<option ${s==st?'selected':''}>${s}</option>`).join('')}</select></div>`:'').join('')}</div>`).join('')}</div>`}
+function addCart(i){S.cart[i]=(S.cart[i]||0)+1;render()}
+function checkout(){const e=Object.entries(S.cart);if(!e.length)return alert('Keranjang kosong');let t=0;for(const[i,q]of e){if(S.items[i][3]<q)return alert('Stok '+S.items[i][0]+' tidak cukup');}
+ e.forEach(([i,q])=>{S.items[i][3]-=q;t+=S.items[i][6]*q});S.cash.push({d:'Penjualan kasir',t:'in',a:t});S.cart={};render();}
+function payUnit(i){S.units[i][1]='Terisi';S.cash.push({d:'Sewa kamar '+S.units[i][0],t:'in',a:S.units[i][2]});render()}
+function mv(i,s){S.board[i][3]=s;if(s=='Selesai')S.cash.push({d:'Pembayaran '+S.board[i][0],t:'in',a:S.board[i][2]});render()}
+function inv(){return `<div class="flex gap-2 mb-3"><button class="btn" onclick="restock()">+ Tambah Stok Masuk (Restock)</button><button class="btn2" onclick="newItem()">+ Tambah Item Baru</button></div><div class="card overflow-auto"><table class="w-full"><tr><th>SKU</th><th>Nama</th><th>Kategori</th><th>Stok</th><th>Satuan</th><th>Harga Beli</th><th>Status</th></tr>${S.items.map(i=>{const s=stat(i);return `<tr><td>${i[1]}</td><td>${i[0]}</td><td>${i[2]}</td><td><b>${i[3]}</b></td><td>${i[4]}</td><td>${rp(i[5])}</td><td><span class="bd ${s[1]}">${s[0]}</span></td></tr>`}).join('')}</table></div>`}
+function restock(){$('mbody').innerHTML=`<h3 class="font-bold mb-3">Restock Barang</h3><select id="ri">${S.items.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('')}</select><input id="rq" type="number" class="mt-2" placeholder="Jumlah masuk" value="10"><button class="btn mt-3" onclick="doRestock()">Simpan</button>`;$('mprint').classList.add('hidden');modal.classList.remove('hidden')}
+function doRestock(){const i=+$('ri').value,q=+$('rq').value;if(q>0){S.items[i][3]+=q;S.cash.push({d:'Restock '+S.items[i][0],t:'out',a:q*S.items[i][5]})}modal.classList.add('hidden');render()}
+function newItem(){$('mbody').innerHTML=`<h3 class="font-bold mb-3">Item Baru</h3><div class="grid gap-2"><input id="n1" placeholder="Nama item"><input id="n2" placeholder="Kategori"><input id="n3" type="number" placeholder="Stok awal"><input id="n4" placeholder="Satuan (pcs/kg)"><input id="n5" type="number" placeholder="Harga beli"><input id="n6" type="number" placeholder="Harga jual (0 jika bahan)"></div><button class="btn mt-3" onclick="doNew()">Simpan</button>`;$('mprint').classList.add('hidden');modal.classList.remove('hidden')}
+function doNew(){if(!$('n1').value)return;S.items.push([$('n1').value,'NEW-'+String(S.items.length+1).padStart(3,'0'),$('n2').value||'Umum',+$('n3').value||0,$('n4').value||'pcs',+$('n5').value||0,+$('n6').value||0,5]);modal.classList.add('hidden');render()}
+function hr(){const late=n=>S.att.some(a=>a.n==n&&a.st=='Terlambat');const rows=STAFF.map((s,i)=>({s,p:pay(s,late(s[0]))}));
+ const pend=S.leaves.filter(l=>l.st=='Menunggu Persetujuan');
+ return `${pend.length?`<div class="card border-yellow-300 mb-3"><b class="text-sm">Panel Persetujuan Owner</b>${pend.map(l=>`<div class="flex flex-wrap justify-between items-center gap-2 mt-2 text-sm"><span>${l.n} — ${l.type}: ${l.note} (${l.date})</span><span class="flex gap-2"><button class="btn" onclick="appr('${l.id}','Disetujui')">Approve</button><button class="btn2" onclick="appr('${l.id}','Ditolak')">Reject</button></span></div>`).join('')}</div>`:''}
+ <div class="card overflow-auto"><b class="text-sm">Rekap Absensi Hari Ini</b><table class="w-full"><tr><th>Nama</th><th>Jam Masuk</th><th>Lokasi GPS</th><th>Status</th></tr>${S.att.map(a=>`<tr><td>${a.n}</td><td>${a.in}</td><td>${a.loc}</td><td><span class="bd ${a.st=='Terlambat'?'y':a.st=='Izin'?'b':'g'}">${a.st}</span></td></tr>`).join('')}</table></div>
+ <div class="card overflow-auto mt-3"><div class="flex justify-between items-center"><b class="text-sm">Payroll Otomatis</b><button class="btn" onclick="payAll()">Bayar Gaji Semua</button></div><table class="w-full"><tr><th>Nama</th><th>Pokok</th><th>Tunjangan</th><th>Lembur</th><th>Potongan</th><th>Take Home Pay</th><th></th></tr>${rows.map((r,i)=>`<tr><td>${r.s[0]}</td><td>${rp(r.p.pokok)}</td><td>${rp(r.p.tun)}</td><td>${rp(r.p.ot)}</td><td class="text-red-600">-${rp(r.p.pot)}</td><td><b>${rp(r.p.thp)}</b></td><td><button class="btn2" onclick="slipModal(${i})">Lihat Detail Slip Gaji</button></td></tr>`).join('')}</table></div>`}
+function appr(id,s){S.leaves.find(l=>l.id==id).st=s;render()}
+function payAll(){const t=STAFF.reduce((a,s)=>a+pay(s,S.att.some(x=>x.n==s[0]&&x.st=='Terlambat')).thp,0);S.cash.push({d:'Pembayaran gaji karyawan',t:'out',a:t});render()}
+function slipModal(i){const s=STAFF[i],p=pay(s,S.att.some(a=>a.n==s[0]&&a.st=='Terlambat'));
+ $('mbody').innerHTML=`<div class="text-center"><b class="hd text-blue-600">ZHEDVANOIS.ID</b><p class="text-xs text-slate-500">Slip Gaji — ${new Date().toLocaleDateString('id-ID',{month:'long',year:'numeric'})}</p></div><p class="mt-3 text-sm"><b>${s[0]}</b><br>${s[1]}</p><table class="w-full mt-2"><tr><td>Gaji Pokok</td><td class="text-right">${rp(p.pokok)}</td></tr><tr><td>Tunjangan</td><td class="text-right">${rp(p.tun)}</td></tr><tr><td>Lembur</td><td class="text-right">${rp(p.ot)}</td></tr><tr><td>Potongan Keterlambatan</td><td class="text-right text-red-600">-${rp(p.pot)}</td></tr><tr><td><b>Take Home Pay</b></td><td class="text-right"><b>${rp(p.thp)}</b></td></tr></table>`;$('mprint').classList.remove('hidden');modal.classList.remove('hidden')}
+function fin(){const i=sum('in'),o=sum('out');return `<div class="grid grid-cols-3 gap-3">${kpi('Kas Masuk',rp(i),'text-green-600')}${kpi('Kas Keluar',rp(o),'text-red-600')}${kpi('Saldo Kas Bersih',rp(i-o))}</div>
+ <div class="card mt-3"><b class="text-sm">+ Catat Pengeluaran Operasional</b><div class="grid sm:grid-cols-3 gap-2 mt-2"><input id="ed" placeholder="Misal: Bayar listrik"><input id="ea" type="number" placeholder="Nominal (Rp)"><button class="btn" onclick="addExp()">Catat</button></div></div>
+ <div class="card overflow-auto mt-3"><b class="text-sm">Buku Kas</b><table class="w-full"><tr><th>Keterangan</th><th>Jenis</th><th>Nominal</th></tr>${[...S.cash].reverse().map(c=>`<tr><td>${c.d}</td><td><span class="bd ${c.t=='in'?'g':'r'}">${c.t=='in'?'Masuk':'Keluar'}</span></td><td>${rp(c.a)}</td></tr>`).join('')}</table></div>`}
+function addExp(){const a=+$('ea').value;if(!a||!$('ed').value)return;S.cash.push({d:$('ed').value,t:'out',a});render()}
+// staff
+let tick;
+function absen(){clearInterval(tick);tick=setInterval(()=>{const e=$('clk');if(e)e.textContent=new Date().toLocaleTimeString('id-ID');else clearInterval(tick)},1000);
+ return `<div class="card text-center max-w-md mx-auto"><p class="text-sm text-slate-500">Halo, ${STAFF[0][0]}</p><p id="clk" class="hd text-4xl font-extrabold my-3">${new Date().toLocaleTimeString('id-ID')}</p>
+ <p class="text-sm">📍 ${SECT[S.sec].loc}<br><span class="text-xs text-slate-500">Koordinat -7.9666, 112.6326 · Lokasi sesuai ✓</span></p>
+ <button class="btn w-full !py-4 mt-4 ${S.clocked?'opacity-50':''}" onclick="clockIn()">ABSEN MASUK SEKARANG</button><button class="btn2 w-full !py-4 mt-2" onclick="clockOut()">ABSEN PULANG</button><p class="text-sm mt-3">${S.clocked?'Status: '+S.clocked:'Belum absen hari ini'}</p></div>`}
+function clockIn(){if(S.clocked)return;const n=new Date(),t=n.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}).replace('.',':'),late=n.getHours()>8||(n.getHours()==8&&n.getMinutes()>15);S.clocked=late?'Masuk '+t+' (Terlambat)':'Masuk '+t+' (Tepat Waktu)';S.att.unshift({n:STAFF[0][0],in:t,loc:'-7.9666, 112.6326',st:late?'Terlambat':'Hadir Tepat Waktu'});render()}
+function clockOut(){if(!S.clocked)return alert('Anda belum absen masuk');S.clocked+=' · Pulang '+new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'});render()}
+function slip(){const p=pay(STAFF[0],S.att.some(a=>a.n==STAFF[0][0]&&a.st=='Terlambat'));return `<div class="card max-w-md mx-auto"><b class="hd">Slip Gaji Saya</b><table class="w-full mt-2"><tr><td>Gaji Pokok</td><td class="text-right">${rp(p.pokok)}</td></tr><tr><td>Tunjangan & Komisi</td><td class="text-right">${rp(p.tun)}</td></tr><tr><td>Lembur</td><td class="text-right">${rp(p.ot)}</td></tr><tr><td>Potongan Keterlambatan</td><td class="text-right text-red-600">-${rp(p.pot)}</td></tr><tr><td><b>Take Home Pay</b></td><td class="text-right"><b>${rp(p.thp)}</b></td></tr></table><button class="btn mt-3" onclick="slipModal(0)">Lihat Slip Digital</button></div>
+ <div class="card max-w-md mx-auto mt-3"><b class="text-sm">Riwayat Penghasilan</b><table class="w-full">${['Oktober','September','Agustus'].map((m,i)=>`<tr><td>${m}</td><td class="text-right">${rp(p.thp-(i*50000))}</td></tr>`).join('')}</table></div>`}
+function cuti(){return `<div class="card max-w-md mx-auto"><b>Ajukan Cuti / Izin / Lembur</b><div class="grid gap-2 mt-3"><select id="lt"><option>Cuti</option><option>Izin Sakit</option><option>Klaim Lembur</option></select><input id="ld" type="date"><input id="ln" placeholder="Keterangan"><button class="btn" onclick="sendLeave()">Kirim Pengajuan</button></div></div>
+ <div class="card max-w-md mx-auto mt-3"><b class="text-sm">Riwayat Pengajuan</b>${S.leaves.map(l=>`<p class="text-sm mt-2">${l.type} — ${l.date||'-'} <span class="bd ${l.st=='Disetujui'?'g':l.st=='Ditolak'?'r':'y'}">${l.st}</span></p>`).join('')||'<p class="text-sm text-slate-400 mt-2">Belum ada pengajuan</p>'}</div>`}
+function sendLeave(){S.leaves.push({id:'L'+Date.now(),n:STAFF[0][0],type:$('lt').value,date:$('ld').value||'hari ini',note:$('ln').value||'-',st:'Menunggu Persetujuan'});render()}
+function tugas(){return `<div class="card max-w-md mx-auto"><b>Jadwal Shift Hari Ini</b><p class="text-sm text-slate-600 mt-1">Shift Pagi · 08:00 – 16:00 · ${SECT[S.sec].loc}</p><b class="block mt-4 text-sm">Checklist SOP Harian</b>${TASKS.map((t,i)=>`<label class="flex gap-2 items-center mt-2 text-sm"><input type="checkbox" class="!w-4" ${S.tasks[i]?'checked':''} onchange="S.tasks[${i}]=this.checked;save()">${t}</label>`).join('')}<p class="text-xs text-slate-500 mt-3">Progres otomatis terlihat oleh Owner.</p></div>`}
+if(load()){}
+lucide.createIcons();
+</script></body></html>
